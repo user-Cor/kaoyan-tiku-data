@@ -118,5 +118,11 @@
       "count": 800,
       "path": "books/zhouyangxin_math800_2027.jsonl"
     }
-  ]
+  ],
+  "image_release": {
+    "url": "https://github.com/user-Cor/kaoyan-tiku-data/releases/tag/images-2026-12-03",
+    "count": 22628,
+    "parts": 26,
+    "index": "image-index.json"
+  }
 }
