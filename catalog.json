@@ -1,0 +1,122 @@
+{
+  "format": "kaoyan-question-bank-v1",
+  "exported_at": "2026-12-03T08:55:46.395Z",
+  "total": 11522,
+  "media_referenced": 22628,
+  "books": [
+    {
+      "key": "wangdao_eight",
+      "title": "王道408模拟卷",
+      "count": 376,
+      "path": "books/wangdao_eight.jsonl"
+    },
+    {
+      "key": "cs_past",
+      "title": "408历年真题",
+      "count": 846,
+      "path": "books/cs_past.jsonl"
+    },
+    {
+      "key": "title:数据结构",
+      "title": "数据结构",
+      "count": 804,
+      "path": "books/title-数据结构.jsonl"
+    },
+    {
+      "key": "title:计算机组成原理",
+      "title": "计算机组成原理",
+      "count": 682,
+      "path": "books/title-计算机组成原理.jsonl"
+    },
+    {
+      "key": "title:操作系统",
+      "title": "操作系统",
+      "count": 760,
+      "path": "books/title-操作系统.jsonl"
+    },
+    {
+      "key": "title:计算机网络",
+      "title": "计算机网络",
+      "count": 643,
+      "path": "books/title-计算机网络.jsonl"
+    },
+    {
+      "key": "math1000_basic_2027",
+      "title": "2027张宇1000题·基础篇",
+      "count": 392,
+      "path": "books/math1000_basic_2027.jsonl"
+    },
+    {
+      "key": "math1000_advanced_2027",
+      "title": "2027张宇1000题·提高篇",
+      "count": 439,
+      "path": "books/math1000_advanced_2027.jsonl"
+    },
+    {
+      "key": "xiao",
+      "title": "肖1000（2027）",
+      "count": 1154,
+      "path": "books/xiao.jsonl"
+    },
+    {
+      "key": "quyi",
+      "title": "曲艺《甄选题集》（2027）",
+      "count": 792,
+      "path": "books/quyi.jsonl"
+    },
+    {
+      "key": "xutao",
+      "title": "徐涛十套卷",
+      "count": 330,
+      "path": "books/xutao.jsonl"
+    },
+    {
+      "key": "xutao_youti_basic",
+      "title": "徐涛《通关优题库·基础题篇》（2027）",
+      "count": 645,
+      "path": "books/xutao_youti_basic.jsonl"
+    },
+    {
+      "key": "xutao_youti_advanced",
+      "title": "徐涛《通关优题库·提高题篇》（2027）",
+      "count": 630,
+      "path": "books/xutao_youti_advanced.jsonl"
+    },
+    {
+      "key": "xutao_youti_real",
+      "title": "徐涛《通关优题库·强化真题集》（2027）",
+      "count": 228,
+      "path": "books/xutao_youti_real.jsonl"
+    },
+    {
+      "key": "legjie_plan",
+      "title": "腿姐《刷题计划》（2027）",
+      "count": 1371,
+      "path": "books/legjie_plan.jsonl"
+    },
+    {
+      "key": "legjie_eight",
+      "title": "腿姐《冲刺专项8套卷》（2027）",
+      "count": 264,
+      "path": "books/legjie_eight.jsonl"
+    },
+    {
+      "key": "legjie_real",
+      "title": "腿姐《拆真题》（2022—2026）",
+      "count": 190,
+      "path": "books/legjie_real.jsonl"
+    },
+    {
+      "key": "zhangyu_eight",
+      "title": "张宇《8套卷》（数二）（2027）",
+      "count": 176,
+      "path": "books/zhangyu_eight.jsonl"
+    },
+    {
+      "key": "zhouyangxin_math800_2027",
+      "title": "2027版 396经济类综合能力数学800题（周洋鑫）",
+      "count": 800,
+      "path": "books/zhouyangxin_math800_2027.jsonl"
+    }
+  ]
+}
